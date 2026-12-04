@@ -43,7 +43,7 @@ public final class RuntimeBridge {
             if(store!=null&&save.equals(currentSave)) return true;
             if(store!=null) {close(lastTime);if(store!=null) return false;}
             String gameVersion=zombie.core.Core.getInstance().getVersionNumber();
-            if(!gameVersion.equals("42.22")&&!gameVersion.startsWith("42.22.")) throw new IllegalStateException("unsupported game build "+gameVersion);
+            if(!gameVersion.equals("42.23")&&!gameVersion.startsWith("42.23.")) throw new IllegalStateException("unsupported game build "+gameVersion);
             WorldTime now=clock();
             store=new JsonStockStore(save,now);service=new StockService(store);currentSave=save;lastTime=now;
             lights=new LightQueries();lightRejectLogs.clear();observedChunks.clear();observed.clear();measured.clear();failureLogged=false;definitionsWaiting=false;nativeZones=null;catalog=null;search=null;finds=searchRules==null?null:new FindRuntime(service,searchRules);

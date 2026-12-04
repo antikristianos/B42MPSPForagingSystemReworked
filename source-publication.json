@@ -3,16 +3,16 @@
   "Project": "B42MPSPForagingSystemReworked",
   "Repository": "antikristianos/B42MPSPForagingSystemReworked",
   "Branch": "wip",
-  "Tag": "wip-1.102",
-  "ModVersion": "0.2.4",
-  "CollectionVersion": "1.102",
+  "Tag": "wip-1.129",
+  "ModVersion": "0.2.5",
+  "CollectionVersion": "1.129",
   "WorkshopId": 3802764936,
   "WorkshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3802764936",
-  "UploadManifestSha256": "85475D820DB5830357B557617166E6F0E3D647E72BCD32513FB947872DEE6E3C",
+  "UploadManifestSha256": "1C4E21CE61D73CCD7065648BB2E55CB574FB44E0D8F0706C3E491F7FF9325582",
   "Artifact": {
-    "Path": "mods/B42MPSPForagingSystemReworked_WIP/42.22/media/java/B42MPSPForagingSystemReworked.jar",
-    "Size": 93175,
-    "Sha256": "43EFE4E63BBEE53BBD7AD46EDBA2CC5196D3286B22A6DE4F8AD0098A7C371255"
+    "Path": "mods/B42MPSPForagingSystemReworked_WIP/42.23/media/java/B42MPSPForagingSystemReworked.jar",
+    "Size": 93180,
+    "Sha256": "235F2290798494B885C8B2DA2880133ADD1DC980EF9316A3E22828EA6A194D72"
   },
   "AdditionalArtifacts": [],
   "Sources": [
@@ -23,18 +23,18 @@
     },
     {
       "Path": "MANIFEST.MF",
-      "Size": 167,
-      "Sha256": "8D44F6E8298838F2010DE481EE332342250F495BD7139C0F1768F5C63A8204C9"
+      "Size": 173,
+      "Sha256": "BE2AF7F16B79AD0DF5351FB3DD3638E88C7B71AF0BE0B2E3A81380E2C62D51DF"
     },
     {
       "Path": "README.md",
       "Size": 1479,
-      "Sha256": "2046492BD09C8280DB542251D3C201D59CBDE213D4D8FB05C2E1953291955556"
+      "Sha256": "6E996B1E3733363AAA417ABE1174FCBC5025D0C4B21502D9449FCE4C330CB40F"
     },
     {
       "Path": "build.json",
       "Size": 8958,
-      "Sha256": "6BD62DF981E28BC68ED58FE938298D0D2E8756706A24BCBA884C919A7E0A4D0F"
+      "Sha256": "0825122057F0653A4E83B197805E4F203D4DDE0F3475C90F4CF0343E05615CEF"
     },
     {
       "Path": "build.ps1",
@@ -42,34 +42,34 @@
       "Sha256": "8389B7B0B5515387FA5D9B3989FED7C8629DA7762817C03AD266B69DE5B2B0FD"
     },
     {
-      "Path": "runtime/42.22/media/lua/client/B42ForagingClient.lua",
+      "Path": "runtime/42.23/media/lua/client/B42ForagingClient.lua",
       "Size": 9644,
       "Sha256": "38E749958A6CD46995DBBD1E98AF6537CCF787E21D4341A54A75382D2254080A"
     },
     {
-      "Path": "runtime/42.22/media/lua/server/B42ForagingVanillaServer.lua",
+      "Path": "runtime/42.23/media/lua/server/B42ForagingVanillaServer.lua",
       "Size": 484,
       "Sha256": "997A01E8C533372798CE8EB297B25D8B100412CCE7A95AEFF3CEE0371ED0AC31"
     },
     {
-      "Path": "runtime/42.22/media/lua/shared/B42ForagingIntegration.lua",
+      "Path": "runtime/42.23/media/lua/shared/B42ForagingIntegration.lua",
       "Size": 9234,
       "Sha256": "4E96DDB66BC7A08637E149D0D130242D40B3ED168CDDC641B4B0E9E429B69812"
     },
     {
-      "Path": "runtime/42.22/media/lua/shared/B42ForagingPickup.lua",
+      "Path": "runtime/42.23/media/lua/shared/B42ForagingPickup.lua",
       "Size": 2804,
       "Sha256": "B53EF831F5F11B2F1DB3AA2048025471BDF0FC81F860823E452FAD91E2E71482"
     },
     {
-      "Path": "runtime/42.22/media/lua/shared/B42ForagingRules.lua",
+      "Path": "runtime/42.23/media/lua/shared/B42ForagingRules.lua",
       "Size": 10116,
       "Sha256": "E06F70EB032C7C50B3CEA8AD7E9CCD38AA79A91D7F906DBEFC727549148AC330"
     },
     {
-      "Path": "runtime/42.22/mod.info",
+      "Path": "runtime/42.23/mod.info",
       "Size": 596,
-      "Sha256": "616A4F2083BF2EEE18369DBA5C4125C4372CBDD0690DEA6520C8373B59AEBFD2"
+      "Sha256": "E5E6802032F9EC58CE9BA78E9315501EF3A55CC9621F254067314917F7B04089"
     },
     {
       "Path": "src/antikristianos/foraging/FindRuntime.java",
@@ -104,7 +104,7 @@
     {
       "Path": "src/antikristianos/foraging/Main.java",
       "Size": 455,
-      "Sha256": "8F43330E0116F9AD230611009B85A93E33D03BA7FCA879FD86F49C20F9672547"
+      "Sha256": "53512ED5AA9EDC9B005EFBE11C5AB9E5068EBA53197C23A8D044562BD94D60E6"
     },
     {
       "Path": "src/antikristianos/foraging/NativeZones.java",
@@ -134,7 +134,7 @@
     {
       "Path": "src/antikristianos/foraging/RuntimeBridge.java",
       "Size": 14149,
-      "Sha256": "C52F4D23C4018C807DCAD8077A928DDBC037C4328822912B639483E080A5BFCE"
+      "Sha256": "6ADF9735A9C60C6574017206B0C27153C55C6E56EC0F15F77ED0F0AC288B3EB5"
     },
     {
       "Path": "src/antikristianos/foraging/SearchCadence.java",

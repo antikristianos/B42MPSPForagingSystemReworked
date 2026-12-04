@@ -66,7 +66,7 @@
     {
       "Path": "antikristianos/foraging/Main.class",
       "Size": 796,
-      "Sha256": "7858F5EBC4E46CA438D83C271260002FB31CED6B90FDD4D70DC0175F1C0B8418"
+      "Sha256": "66D22621ABFACFDDFE7F82ACA2282AE6D5A3F08CFD4BC7A55A6B89D9C9463855"
     },
     {
       "Path": "antikristianos/foraging/NativeZones$1.class",
@@ -106,7 +106,7 @@
     {
       "Path": "antikristianos/foraging/RuntimeBridge.class",
       "Size": 17212,
-      "Sha256": "1C966E8D139724E0180CDA58ACF70C8902B2A56369BF5ADE3770AD7DD86409BA"
+      "Sha256": "CF56138AD691BA51EC03806CDDC2CEF96BEB9E1F910687688D5D7EBB1440D5CB"
     },
     {
       "Path": "antikristianos/foraging/SearchCadence.class",
@@ -237,8 +237,8 @@
   "Dependencies": [
     {
       "Path": "projectzomboid.jar",
-      "Size": 68815659,
-      "Sha256": "3C4A7C5F149D784758C6FB5F8FA85F3A21D572E38BC081400E89035F8120D287"
+      "Size": 68768809,
+      "Sha256": "08BCBEFE2C0E1B6EF7993571593D8A8C389A0F9DB0765F9D1E3A61DF9BF49EE9"
     },
     {
       "Path": "ZombieBuddy.jar",
